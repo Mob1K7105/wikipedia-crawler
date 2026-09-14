@@ -206,7 +206,7 @@ def depth(url, destination):
 
 def main():
 
-    url = text2url(input("URL: "))
+    url = text2url(input("Start: "))
 
     destination = text2url(input('Destination: '))
 
